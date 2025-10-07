@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <style>
+        body { font-family: Arial; background-color: #e8f0fe; text-align: center; margin-top: 100px; }
+        a { text-decoration: none; color: #fff; background: #f44336; padding: 10px 20px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Welcome, {{ request.user.username }}!</h1>
+    <a href="{% url 'logout' %}">Logout</a>
+</body>
+</html>
